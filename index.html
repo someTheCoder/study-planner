@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Study Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Study Planner</h1>
+        <p>Stay organised and achieve your goals.</p>
+        <p>Created by: Someleze Qutu</p>
+    </header>
+
+    <main>
+
+        <section class="planner">
+
+            <h2>Add a Study Task</h2>
+
+            <form id="taskForm">
+
+                <input
+                    type="text"
+                    id="taskName"
+                    placeholder="What do you need to study?"
+                    required
+                >
+
+                <select id="subject" required>
+                    <option value="">Choose a subject</option>
+                    <option value="CIS">Computer Information Systems</option>
+                    <option value="CS">Computer Science</option>
+                    <option value="BM">Business Management</option>
+                    <option value="HCI">Human-Computer Interaction</option>
+                </select>
+
+                <input
+                    type="date"
+                    id="dueDate"
+                    required
+                >
+
+                <button type="submit">Add Task</button>
+
+            </form>
+
+            <p id="message"></p>
+
+        </section>
+
+        <section class="tasks">
+
+            <h2>My Tasks</h2>
+
+            <p id="counter">0 of 0 tasks done</p>
+
+            <div class="filters">
+                <button type="button" data-filter="all">All</button>
+                <button type="button" data-filter="todo">To do</button>
+                <button type="button" data-filter="done">Done</button>
+            </div>
+
+            <div id="taskList">
+                <!-- JavaScript will display tasks here -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+

@@ -1,0 +1,185 @@
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f5f9;
+    color: #222;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Main content */
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Sections */
+.planner,
+.tasks {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Form layout */
+#taskForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Inputs and dropdown */
+input,
+select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+/* Buttons */
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #3157c8;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #2443a5;
+}
+
+/* Filter buttons */
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Message */
+#message {
+    color: #c0392b;
+}
+
+/* Task list */
+#taskList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Completed task */
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Phone layout */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .planner,
+    .tasks {
+        padding: 15px;
+    }
+
+    .filters {
+        flex-wrap: wrap;
+    }
+
+    .filters button {
+        flex: 1;
+    }
+
+
+    .task-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .task-card h3 {
+        width: 100%;
+    }
+
+    .task-card button {
+        width: 100%;
+    }
+
+
+}
+
+/* Individual task cards */
+.task-card {
+    background-color: #f8f9fc;
+    border: 1px solid #e0e4ec;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+/* Task headings */
+.task-card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* Task information */
+.task-card p {
+    margin: 6px 0;
+    color: #555;
+}
+
+/* Completed tasks */
+.task-card .completed {
+    color: #777;
+}
+
+
+/* Highlight overdue tasks */
+.overdue {
+    border: 2px solid #e74c3c;
+    background-color: #fff1f0;
+}
+
+
+/* Arrange task information neatly */
+.task-card {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Give the task name space */
+.task-card h3 {
+    flex: 1;
+}
+
+/* Make the checkbox smaller */
+.task-card input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+}
+
+/* Make the delete button red */
+.task-card button {
+    background-color: #d64545;
+}
+
+/* Darker red when hovering */
+.task-card button:hover {
+    background-color: #b52b2b;
+}
